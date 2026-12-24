@@ -4,7 +4,7 @@
 - **Penonton:** penikmat cerita horor dan pendaki di TikTok/Reels/Shorts
 - **Pesan utama:** Hormati tempat yang kamu datangi, dan jangan menyembunyikan kebenaran.
 - **Durasi:** ~2 menit 45 detik (perkiraan)
-- **Status:** menunggu ACC
+- **Status:** ACC
 - **Catatan:** fiksi. Semua nama orang, gunung, dan tempat adalah karangan.
 
 ## Tokoh
