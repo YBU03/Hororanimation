@@ -1,6 +1,6 @@
 # WARUNG TENGAH ALAS, Episode 3: Kursi Besar (Naskah v1)
 
-- **Status:** menunggu ACC
+- **Status:** ACC, sudah diproduksi
 - **Durasi:** sekitar 1,5 menit (perkiraan), 9:16
 - **Pesan utama:** Butuh bukan alasan untuk mengambil yang bukan hak kita.
 - **Tokoh:** Bagas, Genderuwo, Tetangga (lewat telepon), Mbah Karso, para pembeli malam
