@@ -1,6 +1,6 @@
 # WARUNG TENGAH ALAS, Episode 1: Pembeli Pojok (Naskah v1)
 
-- **Status:** menunggu ACC
+- **Status:** ACC, narasi sudah direkam
 - **Durasi:** sekitar 1,5 menit (perkiraan), 9:16
 - **Pesan utama:** Larangan orang tua tidak selalu dijelaskan, tapi ada alasannya.
 - **Tokoh:** Bagas (22, penjaga malam), Mbah Karso (pemilik), Pocong (pembeli pojok)
