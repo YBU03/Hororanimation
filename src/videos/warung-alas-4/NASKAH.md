@@ -1,6 +1,6 @@
 # WARUNG TENGAH ALAS, Episode 4: Aturan Tujuh (Naskah v1, tamat)
 
-- **Status:** menunggu ACC
+- **Status:** ACC, sudah diproduksi
 - **Durasi:** sekitar 1,5 menit (perkiraan), 9:16
 - **Pesan utama:** Yang bukan hakmu selalu ada harganya.
 - **Tokoh:** Bagas, Mbah Karso, Ibu, Bagas tua, anak muda, para pembeli malam
@@ -16,7 +16,7 @@
 8. **Narator:** Bagas cepat-cepat mengembalikan uang itu.
 9. **Narator:** Tapi di tangannya, semua sudah jadi daun kering.
 10. **Mbah Karso:** Terlambat, Le. Sekarang, aku boleh pulang.
-11. **Narator:** Bayangan Mbah Karso kembali. Bayangan Bagas, hilang.
+11. **Narator:** Bayangan Mbah Karso kembali. Bayangan Bagas, sudah hilang.
 12. **Narator:** Pagi datang. Bagas mencoba pulang.
 13. **Narator:** Tapi semua jalan, kembali ke warung.
 14. **Narator:** Di rumah, Ibu masih menunggu.
