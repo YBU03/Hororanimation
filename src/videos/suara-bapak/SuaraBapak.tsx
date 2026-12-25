@@ -7,7 +7,7 @@ import { DataProvider, Judul, ShotProvider, Teks } from "../pasar-surup/kit";
 import { SCENES } from "./scenes";
 import { DATA, frames, SHOTS } from "./timeline";
 
-export const SuaraBapak: React.FC<{ audio?: string }> = ({ audio = "vokal.wav" }) => {
+export const SuaraBapak: React.FC<{ audio?: string }> = ({ audio = "final.wav" }) => {
   const [h] = useState(() => delayRender("font"));
   useEffect(() => { Promise.all([700, 800, 900].map((w) => document.fonts.load(`${w} 40px Archivo`))).finally(() => continueRender(h)); }, [h]);
   const a = frames(SHOTS[2]).from, b = frames(SHOTS[27]).from;

@@ -157,9 +157,9 @@ export const Path: React.FC<{ c?: string }> = ({ c = "#8d7350" }) => (
   <g filter="url(#sh)"><path d="M66 560 Q150 440 116 398 Q100 374 146 350 L162 350 Q128 376 156 400 Q212 440 232 560Z" fill={c} />
     {Array.from({ length: 14 }, (_, i) => <ellipse key={i} cx={R("pp" + i, 118, 190)} cy={R("pq" + i, 408, 480)} rx={R("pr" + i, 2, 5)} ry={R("ps" + i, 1, 2.4)} fill="#0003" />)}</g>
 );
-export const Fog: React.FC<{ y?: number; o?: number; c?: string; n?: number }> = ({ y = 330, o = 0.5, c = "#e4e8e2", n = 6 }) => {
+export const Fog: React.FC<{ y?: number; o?: number; c?: string; n?: number; alas?: boolean }> = ({ y = 330, o = 0.5, c = "#e4e8e2", n = 6, alas }) => {
   const { t } = useShot();
-  return <g filter="url(#blur)" opacity={o}>{Array.from({ length: n }, (_, i) => <ellipse key={i} cx={((R("fx" + i, 0, 420) + t * R("fv" + i, 5, 16)) % 440) - 80} cy={y + R("fy" + i, -36, 36)} rx={R("fr" + i, 60, 110)} ry={R("fh" + i, 9, 20)} fill={c} />)}</g>;
+  return <g filter="url(#blur)" opacity={o}>{alas && <rect x={-120} y={y + 6} width={560} height={260} fill={c} />}{Array.from({ length: n }, (_, i) => <ellipse key={i} cx={((R("fx" + i, 0, 420) + t * R("fv" + i, 5, 16)) % 440) - 80} cy={y + R("fy" + i, -36, 36)} rx={R("fr" + i, 60, 110)} ry={R("fh" + i, 9, 20)} fill={c} />)}</g>;
 };
 export const Rain: React.FC<{ o?: number; c?: string; n?: number }> = ({ o = 0.55, c = "#cfdde6", n = 70 }) => {
   const { f } = useShot();

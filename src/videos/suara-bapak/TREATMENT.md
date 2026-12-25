@@ -1,6 +1,6 @@
-# TREATMENT: SUARA BAPAK (Storyboard v1)
+# TREATMENT: SUARA BAPAK (final)
 
-- **Status:** menunggu ACC
+- **Status:** ACC, sudah diproduksi
 - **Format:** 1080x1920 (9:16), 30 fps
 - **Durasi:** 1:35.90, 28 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).
 - **Gambar:** `storyboard/bagian-1.png` sampai `bagian-4.png`, diambil dari adegan dengan cahaya sebenarnya.

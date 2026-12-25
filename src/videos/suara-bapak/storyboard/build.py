@@ -35,7 +35,7 @@ Kartu akhir|Judul, slogan, logo Sandeykala, keterangan fiksi|Huruf menempel satu
 assert len(K) == len(D["shots"]) == 28
 mm = lambda x: f"{int(x//60)}:{x%60:05.2f}"
 R = [(s, *k.split("|"), [b for b in D["baris"] if b["shot"] == s["id"]]) for s, k in zip(D["shots"], K)]
-md = ["# TREATMENT: SUARA BAPAK (Storyboard v1)", "", "- **Status:** menunggu ACC", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 28 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
+md = ["# TREATMENT: SUARA BAPAK (final)", "", "- **Status:** ACC, sudah diproduksi", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 28 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
       "- **Gambar:** `storyboard/bagian-1.png` sampai `bagian-4.png`, diambil dari adegan dengan cahaya sebenarnya.", "- Dibuat oleh `storyboard/build.py`; ubah isi di sana.", "", "## Aturan gaya",
       "- Cahaya bercerita: **jingga dari bawah = Peniru**, **putih kebiruan = Bapak asli**, **emas = kenangan**.", "- Peniru selalu memanggil \"Arga\", tidak punya bayangan, dan senyumnya melebar tiap kali muncul.", "- Bapak asli selalu memanggil \"Nang\". Sarung kotak hijau-merah adalah penandanya.", "- Peniru memakai sarung yang sama, supaya penonton ikut tertipu.", "- Label judul di atas mulai S03; subtitle putih di bawah tengah.", ""]
 for i, (s, uk, gb, gr, ch, sn, bs) in enumerate(R, 1):

@@ -38,8 +38,8 @@ export const Panggung: React.FC<{
   );
 };
 /** Garis cahaya di tepi boneka. dx>0: tepi kiri menyala; dx<0: tepi kanan. */
-export const Rim: React.FC<{ id: string; c?: string; dx?: number; dy?: number; o?: number; children: React.ReactNode }> = ({ id, c = BULAN, dx = 2.4, dy = 1.6, o = 0.9, children }) => (
-  <><filter id={id} x="-20%" y="-20%" width="140%" height="140%" colorInterpolationFilters="sRGB"><feColorMatrix in="SourceAlpha" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 3 -1.6" result="a" /><feOffset in="a" dx={dx} dy={dy} result="o" /><feComposite in="a" in2="o" operator="out" result="e" /><feFlood floodColor={c} /><feComposite in2="e" operator="in" /><feGaussianBlur stdDeviation=".5" /></filter><g filter={`url(#${id})`} opacity={o}>{children}</g></>
+export const Rim: React.FC<{ id: string; c?: string; dx?: number; dy?: number; o?: number; pudar?: [number, number]; children: React.ReactNode }> = ({ id, c = BULAN, dx = 2.4, dy = 1.6, o = 0.9, pudar = [300, 390], children }) => (
+  <><filter id={id} x="-20%" y="-20%" width="140%" height="140%" colorInterpolationFilters="sRGB"><feColorMatrix in="SourceAlpha" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 3 -1.6" result="a" /><feOffset in="a" dx={dx} dy={dy} result="o" /><feComposite in="a" in2="o" operator="out" result="e" /><feFlood floodColor={c} /><feComposite in2="e" operator="in" /><feGaussianBlur stdDeviation=".5" /></filter><linearGradient id={`${id}g`} gradientUnits="userSpaceOnUse" x1="0" x2="0" y1={pudar[0]} y2={pudar[1]}><stop offset="0" stopColor="#fff" /><stop offset="1" stopColor="#000" /></linearGradient><mask id={`${id}m`} maskUnits="userSpaceOnUse" x={-300} y={-300} width={900} height={1100}><rect x={-300} y={-300} width={900} height={1100} fill={`url(#${id}g)`} /></mask><g mask={`url(#${id}m)`}><g filter={`url(#${id})`} opacity={o}>{children}</g></g></>
 );
 
 /* ---------- tokoh ---------- */
