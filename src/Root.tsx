@@ -1,7 +1,13 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
+import { Profil } from "./branding/Profil";
 import { PasarSurup } from "./videos/pasar-surup/PasarSurup";
 import { DURASI, FPS } from "./videos/pasar-surup/timeline";
 
 export const Root: React.FC = () => (
-  <Composition id="PasarSurup" component={PasarSurup} durationInFrames={DURASI} fps={FPS} width={1080} height={1920} />
+  <>
+    <Composition id="PasarSurup" component={PasarSurup} durationInFrames={DURASI} fps={FPS} width={1080} height={1920} />
+    {[1, 2, 3].map((v) => (
+      <Still key={v} id={`Profil${v}`} component={Profil} defaultProps={{ v }} width={1080} height={1080} />
+    ))}
+  </>
 );
