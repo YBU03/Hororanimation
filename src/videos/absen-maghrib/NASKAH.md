@@ -1,7 +1,7 @@
 # ABSEN MAGHRIB (Naskah v1)
 
-- **Status:** menunggu ACC
-- **Durasi:** sekitar 1,5 menit (perkiraan), 9:16
+- **Status:** ACC, narasi asli sudah direkam
+- **Durasi:** 1:31, 9:16
 - **Pesan utama:** Maghrib waktunya mengaji dan belajar, bukan kelayaban. Tempat yang ditinggalkan bisa diisi yang lain.
 - **Tokoh:** Dimas (12), Raka (temannya, tanpa dialog), Ustaz, Ibu, Sosok (peniru Dimas)
 - **Batas:** Sosok tidak pernah membaca doa atau ayat. Isi doa Dimas tidak diperdengarkan, hanya dinarasikan.
