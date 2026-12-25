@@ -7,7 +7,7 @@ Butuh Node.js 22.23.4+, Python 3.10+, FFmpeg, dan `make`.
 ```bash
 npm run setup      # pasang Remotion + OpenMontage (di ./OpenMontage)
 npm run dev        # buka Remotion Studio
-npm run render     # render ke out/main.mp4
+npm run render     # render ke out/pasar-surup.mp4
 ```
 
 Folder `OpenMontage/` tidak ikut di-commit; `scripts/setup.sh` mengunduh versi yang sudah dikunci.

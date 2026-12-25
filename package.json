@@ -5,10 +5,11 @@
   "scripts": {
     "setup": "bash scripts/setup.sh",
     "dev": "remotion studio",
-    "render": "remotion render Main out/main.mp4",
+    "render": "remotion render PasarSurup out/pasar-surup.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@fontsource/archivo": "5.3.1",
     "@remotion/cli": "4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",

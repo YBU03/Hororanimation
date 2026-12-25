@@ -1,0 +1,24 @@
+# Kredit efek suara
+
+- **Sonic Pi samples** (CC0): dengung, drone, desir-gelap, piano, paduan, dentum, hentak1, hentak2, kertas, desis, detak. https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+- **Pixabay Content License** (lewat OpenMontage/hyperframes-media): klik, ketik, notif, glitch, riser, whoosh
+- **Supertonic 3** (dibuat dengan TTS): gumam-pasar, dialog sementara di vokal.wav
+- Gamelan, gong, peluit, piring, batu, dan detak jantung disintesis oleh `src/videos/pasar-surup/suara/mix.py`
+- **ESC-50, hanya klip CC0** (https://github.com/karolpiczak/ESC-50):
+  - [1-17367-A.ogg]: clip derived from unlocki door to mod rain.wav (http://www.freesound.org/people/cognito%20perceptu/sounds/17367/) by cognito perceptu [CC0]
+  - [1-26222-A.ogg]: clip derived from medium heavey rain.wav (http://www.freesound.org/people/Walter_Odington/sounds/26222/) by Walter_Odington [CC0]
+  - [3-117504-A.ogg]: clip derived from winter wind 01a.aiff (http://www.freesound.org/people/klangfabrik/sounds/117504/) by klangfabrik [CC0]
+  - [5-179496-A.ogg]: clip derived from 111224_04 wind.WAV (http://www.freesound.org/people/toiletrolltube/sounds/179496/) by toiletrolltube [CC0]
+  - [4-187769-A.ogg]: clip derived from binaural-birds-06-05-2013.flac (http://www.freesound.org/people/dwareing/sounds/187769/) by dwareing [CC0]
+  - [4-223127-A.ogg]: clip derived from general birdsong.wav (http://www.freesound.org/people/keweldog/sounds/223127/) by keweldog [CC0]
+  - [3-129678-A.ogg]: clip derived from crickets (http://www.freesound.org/people/FreethinkerAnon/sounds/129678/) by FreethinkerAnon [CC0]
+  - [1-155858-E.ogg]: clip derived from Footsteps in Factory Hall on Wood and Concrete.wav (http://www.freesound.org/people/RutgerMuller/sounds/155858/) by RutgerMuller [CC0]
+  - [1-155858-A.ogg]: clip derived from Footsteps in Factory Hall on Wood and Concrete.wav (http://www.freesound.org/people/RutgerMuller/sounds/155858/) by RutgerMuller [CC0]
+  - [1-51805-A.ogg]: clip derived from door hinge squeak creak o,c.aiff (http://www.freesound.org/people/kyles/sounds/51805/) by kyles [CC0]
+  - [1-51805-C.ogg]: clip derived from door hinge squeak creak o,c.aiff (http://www.freesound.org/people/kyles/sounds/51805/) by kyles [CC0]
+  - [2-139748-A.ogg]: clip derived from water dripping 1 (http://www.freesound.org/people/hybu/sounds/139748/) by hybu [CC0]
+  - [3-156907-A.ogg]: clip derived from Water drop (http://www.freesound.org/people/Elfman-Rox/sounds/156907/) by Elfman-Rox [CC0]
+  - [1-17808-B.ogg]: clip derived from Foc.WAV (http://www.freesound.org/people/Everard/sounds/17808/) by Everard [CC0]
+  - [1-18631-A.ogg]: clip derived from female deep breathing.aif (http://www.freesound.org/people/Walter_Odington/sounds/18631/) by Walter_Odington [CC0]
+  - [4-161519-A.ogg]: clip derived from 20120720Thunder.wav (http://www.freesound.org/people/daveincamas/sounds/161519/) by daveincamas [CC0]
+  - [1-75162-A.ogg]: clip derived from crow.wav (http://www.freesound.org/people/nigelcoop/sounds/75162/) by nigelcoop [CC0]

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sumber tunggal storyboard: menulis ../TREATMENT.md dan sheets.html (sketsa konsep)."""
-import html, math, os, random
+import json, html, math, os, random
 HERE = os.path.dirname(os.path.abspath(__file__))
 SKIN, HAIR = "#a9744a", "#1b1614"
 DAY, FOG, DUSK, NIGHT, HOME = "day", "fog", "dusk", "night", "home"
@@ -182,19 +182,21 @@ S = [
 (6,"Sangat dekat","Batu terakhir mengepul, terjepit potongan topi oranye",[(N,"Batu terakhirnya... masih hangat.")],"Uap naik seperti napas","Napas pelan dari dalam batu",1.4),
 (7,"Lebar","Perempuan berdiri jauh di jalur, memunggungi kita",[(N,"Kalau di gunung ada orang asing mengajakmu adu cepat..."),(N,"lihat dulu jejak kakinya.")],"Kamera maju, turun ke tanah: jejaknya tidak ada","Angin",.8),
 (7,"Medium","Penjual tanpa wajah memakai topi oranye Bayu",[("Suara Bayu (berbisik)","Monggo, Mas... tumbas...")],"Kepalanya menoleh ke penonton, lampu padam","Bisikan, lalu hening",1.2),
-(7,"Kartu akhir","Judul, keterangan fiksi, logo dan ajakan follow",[],"Label judul menempel di layar gelap","Satu pukulan gong pelan",2.5),
+(7,"Kartu akhir","Judul, keterangan fiksi dan ajakan mengikuti (logo belum ada)",[],"Label judul menempel di layar gelap","Satu pukulan gong pelan",2.5),
 ]
 assert len(S) == 41 == len(D)
 
-WPS = 2.3
-t, rows = 0.0, []
-for i, (sec, shot, pic, lines, move, snd, pause) in enumerate(S, 1):
-    d = round(sum(len(l.split()) for _, l in lines) / WPS + pause + .3 * len(lines), 1)
-    rows.append((i, sec, shot, pic, lines, move, snd, round(t, 1), round(t+d, 1))); t += d
-mm = lambda x: f"{int(x//60)}:{x%60:04.1f}"
+# Waktu final dari audio (data/timing.json ditulis suara/mix.py).
+WAKTU = json.load(open(os.path.join(HERE, "..", "data", "timing.json")))
+rows = []
+for i, ((sec, shot, pic, lines, move, snd, _), w) in enumerate(zip(S, WAKTU["shots"]), 1):
+    assert w["id"] == f"S{i:02}"
+    rows.append((i, sec, shot, pic, lines, move, snd, w["mulai"], w["selesai"]))
+t = WAKTU["total"]
+mm = lambda x: f"{int(x//60)}:{x%60:05.2f}"
 
-md = ["# TREATMENT: PASAR SURUP (Storyboard v1)", "", "- **Status:** menunggu ACC", "- **Format:** 1080x1920 (9:16), 30 fps",
- f"- **Durasi:** ~{mm(t)}, {len(S)} shot. Semua waktu bertanda `~` masih perkiraan dan dikunci setelah suara jadi.",
+md = ["# TREATMENT: PASAR SURUP (Storyboard final)", "", "- **Status:** storyboard ACC, waktu final", "- **Format:** 1080x1920 (9:16), 30 fps",
+ f"- **Durasi:** {mm(t)}, {len(S)} shot. Waktu dikunci dari audio final (`data/timing.json`), dipakai langsung oleh `timeline.ts`.",
  "- **Sketsa:** `storyboard/bagian-1.png` sampai `bagian-7.png` (konsep, bukan gambar final)",
  "- Dibuat oleh `storyboard/build.py`; ubah isi di sana, bukan di file ini.", "",
  "## Aturan gaya", "- Boneka kertas potong: tekstur kertas, bayangan tipis, sendi paku kuningan, gerak kaku.",
@@ -204,8 +206,8 @@ md = ["# TREATMENT: PASAR SURUP (Storyboard v1)", "", "- **Status:** menunggu AC
  "- Perempuan tidak pernah mengayun kaki dan tidak meninggalkan jejak.", "- Label judul di atas mulai S03; subtitle putih pendek di bawah tengah.", ""]
 for sec, name in SEC.items():
     rs = [r for r in rows if r[1] == sec]
-    md += [f"## {sec}. {name} (~{mm(rs[0][7])} - {mm(rs[-1][8])})", "", "| Shot | Waktu | Ukuran | Gambar | Naskah | Gerakan | Suara |", "|---|---|---|---|---|---|---|"]
-    md += [f"| S{i:02} | ~{mm(a)}-{mm(b)} | {sh} | {pic} | {'<br>'.join(f'**{w}:** {l}' for w, l in ls) or '-'} | {mv} | {sn} |" for i, _, sh, pic, ls, mv, sn, a, b in rs] + [""]
+    md += [f"## {sec}. {name} ({mm(rs[0][7])} - {mm(rs[-1][8])})", "", "| Shot | Waktu | Ukuran | Gambar | Naskah | Gerakan | Suara |", "|---|---|---|---|---|---|---|"]
+    md += [f"| S{i:02} | {mm(a)}-{mm(b)} | {sh} | {pic} | {'<br>'.join(f'**{w}:** {l}' for w, l in ls) or '-'} | {mv} | {sn} |" for i, _, sh, pic, ls, mv, sn, a, b in rs] + [""]
 open(os.path.join(HERE, "..", "TREATMENT.md"), "w").write("\n".join(md))
 
 DEFS = """<svg width="0" height="0" style="position:absolute"><defs>
@@ -222,9 +224,9 @@ def panel(i):
 h = ["<!doctype html><meta charset=utf-8><style>*{box-sizing:border-box}body{margin:0;background:#1a1613;color:#efe6d6;font:17px/1.35 'Liberation Sans',Arial,sans-serif}section{width:1500px;padding:36px}h1{font-size:34px;margin:0 0 4px}.m{color:#c9b89c;margin:0 0 24px;font-size:19px}.g{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}.c svg{width:100%;display:block;border-radius:6px}.h{display:flex;justify-content:space-between;margin:10px 0 6px;font-weight:700;font-size:19px}.h span:last-child{color:#e0a15f}.l{margin:0 0 5px}.l b{color:#e0a15f}.x{color:#b9ab95;font-size:15px;margin:3px 0}</style>", DEFS]
 for sec, name in SEC.items():
     rs = [r for r in rows if r[1] == sec]
-    h.append(f'<section id="b{sec}"><h1>{sec}. {name}</h1><p class=m>Pasar Surup, storyboard v1 &nbsp;|&nbsp; ~{mm(rs[0][7])} - {mm(rs[-1][8])} &nbsp;|&nbsp; sketsa konsep, bukan gambar final</p><div class=g>')
+    h.append(f'<section id="b{sec}"><h1>{sec}. {name}</h1><p class=m>Pasar Surup, storyboard final &nbsp;|&nbsp; {mm(rs[0][7])} - {mm(rs[-1][8])} &nbsp;|&nbsp; sketsa konsep, bukan gambar final</p><div class=g>')
     for i, _, sh, pic, ls, mv, sn, a, b in rs:
-        h.append(f'<div class=c>{panel(i)}<div class=h><span>S{i:02} {sh}</span><span>~{b-a:.1f} dtk</span></div>' + "".join(f"<p class=l><b>{w}:</b> {html.escape(l)}</p>" for w, l in ls) + f"<p class=x>Gerak: {mv}</p><p class=x>Suara: {sn}</p></div>")
+        h.append(f'<div class=c>{panel(i)}<div class=h><span>S{i:02} {sh}</span><span>{b-a:.1f} dtk</span></div>' + "".join(f"<p class=l><b>{w}:</b> {html.escape(l)}</p>" for w, l in ls) + f"<p class=x>Gerak: {mv}</p><p class=x>Suara: {sn}</p></div>")
     h.append("</div></section>")
 open(os.path.join(HERE, "sheets.html"), "w").write("\n".join(h))
 print(mm(t), len(S))
