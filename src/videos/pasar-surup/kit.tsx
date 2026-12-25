@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useMemo } from "react";
 import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
-import { BARIS, FPS, MULUT, Shot } from "./timeline";
+import { Baris, BARIS, FPS, MULUT, Shot } from "./timeline";
 
 /* ---------- waktu ---------- */
 export const FONT = "Archivo, 'Liberation Sans', sans-serif";
@@ -8,13 +8,19 @@ export const RED = "#a8201c";
 export const ORANGE = "#e06a26";
 const ShotCtx = createContext<Shot>({ id: "S01", mulai: 0, selesai: 1 });
 export const ShotProvider = ShotCtx.Provider;
+/** Data waktu per video; bawaannya Pasar Surup. */
+export type Data = { baris: Baris[]; mulut: number[] };
+const DataCtx = createContext<Data>({ baris: BARIS, mulut: MULUT });
+export const DataProvider = DataCtx.Provider;
+export const useData = () => useContext(DataCtx);
 
 /** t: detik halus di dalam shot. q: detik 12 fps (gerak patah-patah khas stop motion). */
 export const useShot = () => {
   const shot = useContext(ShotCtx);
+  const { baris, mulut } = useData();
   const f = useCurrentFrame();
   const abs = f + Math.round(shot.mulai * FPS);
-  const lines = BARIS.filter((b) => b.shot === shot.id);
+  const lines = baris.filter((b) => b.shot === shot.id);
   return {
     f,
     t: f / FPS,
@@ -24,7 +30,7 @@ export const useShot = () => {
     talk: (who: string) => {
       const now = abs / FPS;
       const on = lines.some((l) => l.tokoh === who && now >= l.mulai && now <= l.selesai);
-      return on ? MULUT[Math.floor(abs / 2) * 2] ?? 0 : 0;
+      return on ? mulut[Math.floor(abs / 2) * 2] ?? 0 : 0;
     },
   };
 };
@@ -35,8 +41,8 @@ export const pop = (t: number, a: number) => ramp(t, a, a + 0.28, 0, 1, Easing.o
 const R = (s: string | number, a = 0, b = 1) => a + random(s) * (b - a);
 
 /* ---------- panggung & kamera ---------- */
-type Cam = [number, number, number];
-const CamCtx = createContext<Cam>([135, 240, 1]);
+export type Cam = [number, number, number];
+export const CamCtx = createContext<Cam>([135, 240, 1]);
 export type Mood = "day" | "fog" | "dusk" | "night" | "home" | "homeNight";
 const TINT: Record<Mood, [string, number]> = {
   day: ["#e9e2c4", 0.16], fog: ["#8fa0a0", 0.22], dusk: ["#ff9a3d", 0.2], night: ["#1b2f6b", 0.24], home: ["#ffc873", 0.22], homeNight: ["#26345f", 0.32],
@@ -215,7 +221,7 @@ export type PuppetProps = {
   eyes?: Eyes; look?: V2; brow?: "flat" | "up" | "mad" | "sad"; mouth?: "flat" | "smile" | "sad" | "open"; talk?: number;
   top: string; bottom: string; skin?: string; hair?: "short" | "bun" | "blangkon" | "caping" | "none"; hairC?: string;
   hat?: "beanie" | "helmet"; hatC?: string; scarf?: string; skirt?: string; pack?: string; kind?: "jacket" | "kebaya" | "lurik" | "vest";
-  back?: boolean; faceless?: boolean; wet?: boolean; shadow?: boolean; float?: boolean; noBlink?: boolean; hold?: React.ReactNode; seed?: string; opacity?: number;
+  back?: boolean; faceless?: boolean; wet?: boolean; shadow?: boolean; float?: boolean; noBlink?: boolean; hold?: React.ReactNode; onHead?: React.ReactNode; over?: React.ReactNode; seed?: string; opacity?: number;
 };
 const Limb: React.FC<{ p: V2; a: V2; w: number; len: number; c: string; c2: string; end: React.ReactNode; pin?: boolean }> = ({ p, a, w, len, c, c2, end, pin = true }) => {
   const up = `M${-w / 2} -3 Q0 -8 ${w / 2} -3 L${w / 2 - 0.6} ${len} Q0 ${len + 5} ${-w / 2 + 0.6} ${len}Z`; const lo = `M${-w / 2 + 1} -2 Q0 -6 ${w / 2 - 1} -2 L${w / 2 - 2.4} ${len} H${-w / 2 + 2.4}Z`;
@@ -256,6 +262,7 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
           {p.wet && <><path d="M-25 -132 Q-14 -120 -2 -128 Q8 -116 25 -130 L26 -108 Q6 -96 -26 -108Z" fill="#06151a" opacity=".22" />{Array.from({ length: 9 }, (_, i) => { const k = (t * R("dv" + i, 0.35, 0.7) + R("dp" + i)) % 1; return <path key={i} d={`M${R("dx" + i, -26, 26)} ${-128 + k * 128} q-3.4 6 0 8 q3.4 -2 0 -8Z`} fill="#b9dcea" opacity={Math.min(1, (1 - k) * 3) * 0.85} />; })}</>}
           <Limb p={[-23, -127]} a={la} w={14} len={29} c={p.top} c2={sleeve2} end={<Hand c={skin} />} />
           <Limb p={[23, -127]} a={ra} w={14} len={29} c={p.top} c2={sleeve2} end={<g transform="scale(-1 1)"><Hand c={skin}><g transform="scale(-1 1)">{p.hold}</g></Hand></g>} />
+          {p.over}
           <g transform={`rotate(${hd} 0 -140)`}>
             <path d="M-26 -148 Q0 -132 26 -148 Q14 -136 0 -136 Q-14 -136 -26 -148Z" fill="#000" opacity=".25" />
             {hair === "bun" && <circle cy={-212} r={11} fill={hairC} />}
@@ -276,6 +283,7 @@ export const Puppet: React.FC<PuppetProps> = (p) => {
             {p.faceless && !p.back && <><path d="M-14 -174 q5 4 10 0 M4 -174 q5 4 10 0" stroke="#0002" strokeWidth="3" fill="none" /><path d="M-24 -160 Q0 -142 24 -160 Q16 -144 0 -142 Q-16 -144 -24 -160Z" fill="#0002" /></>}
             {p.hat === "beanie" && <><path d="M-34 -183 Q-34 -220 0 -221 Q34 -220 34 -183Z" fill={p.hatC ?? ORANGE} />{[-20, -10, 0, 10, 20].map((i) => <path key={i} d={`M${i * 1.3} -188 Q${i * 1.2} -208 ${i * 0.4} -219`} stroke="#0003" fill="none" />)}<rect x={-36} y={-190} width={72} height={12} rx={5} fill={p.hatC ?? ORANGE} stroke="#0004" strokeWidth=".9" /><circle cy={-223} r={6.5} fill={p.hatC ?? ORANGE} stroke="#0003" /></>}
             {p.hat === "helmet" && <><path d="M-34 -186 Q-34 -220 0 -220 Q34 -220 34 -186Z" fill="#e9e5d6" /><path d="M-39 -187 Q0 -196 39 -187 V-182 Q0 -190 -39 -182Z" fill="#cfcab8" /><rect x={-6} y={-207} width={12} height={9} rx={2} fill="#54503f" /><circle cy={-202.5} r={3} fill="#fff2b0" /></>}
+            {p.onHead}
             {p.scarf && (p.back ? <path d="M-38 -120 Q-42 -216 0 -217 Q42 -216 38 -120 Q0 -108 -38 -120Z" fill={p.scarf} /> : <><path fillRule="evenodd" d="M-39 -118 Q-44 -216 0 -217 Q44 -216 39 -118 Q0 -104 -39 -118Z M0 -141 Q27 -143 27 -172 Q25 -196 0 -197 Q-25 -196 -27 -172 Q-27 -143 0 -141Z" fill={p.scarf} /><path d="M-27 -150 Q-6 -122 30 -128 M27 -150 Q18 -134 -14 -122" stroke="#0004" fill="none" strokeWidth="1.4" /></>)}
           </g>
         </g>
@@ -328,5 +336,27 @@ export const Live: React.FC<{ children: React.ReactNode; n: number; q: number; t
     <Phone><svg viewBox="50 170 170 314" width={170} height={314}><Sky m="day" /><Hills m="day" y={330} /><g opacity={dusk}><Sky m="dusk" /><Hills m="dusk" y={330} /></g>{children}</svg>
       <rect x={8} y={10} width={32} height={15} rx={4} fill="#e5322d" /><Tx x={24} y={21} s={9.5} c="#fff" w={800}>LIVE</Tx><rect x={114} y={10} width={48} height={15} rx={7} fill="#0008" /><Tx x={138} y={21} s={9} c="#fff">{`${n} rb`}</Tx>
       {[1, 2].map((i) => <g key={i} opacity={0.5 + i * 0.25}><rect x={6} y={262 + i * 18} width={ch[(k + i) % 8].length * 4.7 + 12} height={15} rx={7} fill="#0009" /><Tx x={12} y={273 + i * 18} s={8.5} c="#fff" a="start" w={600}>{ch[(k + i) % 8]}</Tx></g>)}</Phone>
+  );
+};
+
+/* ---------- lapisan teks ---------- */
+/** Label judul tetap di atas mulai S03 (kecuali kartu akhir). */
+export const Judul: React.FC<{ children: string }> = ({ children }) => {
+  const f = useCurrentFrame() - 4;
+  if (f < 0) return null;
+  const k = Math.min(1, f / 6);
+  return (
+    <div style={{ position: "absolute", top: 196, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ background: "#dcb685", color: "#2a1a10", fontFamily: FONT, fontWeight: 800, fontSize: 32, letterSpacing: 7, padding: "11px 26px 11px 33px", clipPath: "polygon(1% 7%, 99% 0, 100% 92%, 0 100%)", transform: `rotate(-1.2deg) scale(${1.6 - k * 0.6})`, opacity: k }}>{children}</div>
+    </div>
+  );
+};
+export const Teks: React.FC = () => {
+  const { baris } = useData();
+  const now = useCurrentFrame() / FPS;
+  const b = baris.find((x) => now >= x.mulai - 0.05 && now <= x.selesai + 0.12);
+  if (!b) return null;
+  return (
+    <div style={{ position: "absolute", top: 1330, left: 110, right: 110, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 60, lineHeight: 1.18, textWrap: "balance", color: "#fff", textShadow: "0 0 5px #000, 0 3px 5px #000, 0 5px 18px rgba(0,0,0,.85)" }}>{b.teks}</div>
   );
 };

@@ -3,8 +3,8 @@
 - **Tujuan:** video horor pendek vertikal 9:16 untuk Sandeykala, gaya boneka kertas potong
 - **Penonton:** penikmat cerita horor dan pendaki di TikTok/Reels/Shorts
 - **Pesan utama:** Kalau sudah senja, pulang. Tidak semua yang memanggilmu benar-benar mengenalmu.
-- **Durasi:** ~1 menit 30 detik (perkiraan)
-- **Status:** menunggu ACC
+- **Durasi:** ~1 menit 30 detik (final 1:35.9)
+- **Status:** ACC, narasi asli sudah direkam
 - **Catatan:** fiksi. Semua nama orang dan tempat adalah karangan.
 
 ## Tokoh
@@ -20,7 +20,8 @@
 ## 2. Kesorean (~0:08 - 0:27)
 3. **Narator:** Gunung Sangkala. Arga turun sendirian, kesorean.
 4. **Narator:** Dulu Bapak selalu berpesan:
-5. **Bapak (kenangan):** Kalau maghrib, berhenti. Duduk. Jangan jawab yang memanggil.
+   **Narator:** Kalau sudah senja, pulang. (tambahan dari rekaman)
+5. **Bapak (kenangan):** Kalau kesorean, duduk. Jangan jawab yang memanggil.
 6. **Narator:** Tapi senternya mati. Kabut naik. Arga terus berjalan.
 
 ## 3. Panggilan (~0:27 - 0:45)
@@ -31,7 +32,7 @@
 
 ## 4. Dua suara (~0:45 - 1:08)
 11. **Narator:** Arga melangkah mendekat. Lalu, dari belakang, ada suara lain.
-12. **Bapak:** Nang. Jangan.
+12. **Bapak:** Nang... jangan.
 13. **Narator:** Suara yang sama. Suara Bapak juga.
 14. **Peniru:** Jangan menoleh, Arga! Cepat ke sini!
 15. **Narator:** Di situ Arga sadar. Seumur hidup, Bapak tidak pernah memanggilnya Arga. Selalu "Nang".
