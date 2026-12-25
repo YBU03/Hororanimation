@@ -32,7 +32,7 @@ def env(x, fi, fo):
     if b: x[-b:] *= np.linspace(1, 0, b)
     return x
 def loop(x, dur):
-    n = int(dur*SR); k = int(.4*SR)
+    n = int(dur*SR); k = min(int(.4*SR), len(x)//3)
     if len(x) >= n: return x[:n].copy()
     y = x.copy()
     while len(y) < n:

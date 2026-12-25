@@ -7,6 +7,8 @@ import { AbsenMaghrib } from "./videos/absen-maghrib/AbsenMaghrib";
 import { DURASI as DURASI_AM } from "./videos/absen-maghrib/timeline";
 import { WarungAlas1 } from "./videos/warung-alas-1/WarungAlas1";
 import { DURASI as DURASI_W1 } from "./videos/warung-alas-1/timeline";
+import { WarungAlas2 } from "./videos/warung-alas-2/WarungAlas2";
+import { DURASI as DURASI_W2 } from "./videos/warung-alas-2/timeline";
 import { DURASI, FPS } from "./videos/pasar-surup/timeline";
 
 export const Root: React.FC = () => (
@@ -15,6 +17,7 @@ export const Root: React.FC = () => (
     <Composition id="SuaraBapak" component={SuaraBapak} durationInFrames={DURASI_SB} fps={FPS} width={1080} height={1920} />
     <Composition id="AbsenMaghrib" component={AbsenMaghrib} durationInFrames={DURASI_AM} fps={FPS} width={1080} height={1920} />
     <Composition id="WarungAlas1" component={WarungAlas1} durationInFrames={DURASI_W1} fps={FPS} width={1080} height={1920} />
+    <Composition id="WarungAlas2" component={WarungAlas2} durationInFrames={DURASI_W2} fps={FPS} width={1080} height={1920} />
     {[1, 2, 3].map((v) => (
       <Still key={v} id={`Profil${v}`} component={Profil} defaultProps={{ v }} width={1080} height={1080} />
     ))}

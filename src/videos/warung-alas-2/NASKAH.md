@@ -1,6 +1,6 @@
 # WARUNG TENGAH ALAS, Episode 2: Jangan Mendongak (Naskah v1)
 
-- **Status:** menunggu ACC
+- **Status:** ACC, sudah diproduksi
 - **Durasi:** sekitar 1,5 menit (perkiraan), 9:16
 - **Pesan utama:** Tidak semua yang bikin penasaran harus dilihat.
 - **Tokoh:** Bagas, Kuntilanak (meniru suara Ibu), Perempuan (sundel bolong)
