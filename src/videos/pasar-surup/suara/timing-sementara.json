@@ -1,0 +1,466 @@
+[
+ {
+  "shot": "S01",
+  "tokoh": "Narator",
+  "teks": "Damar hilang lima tahun di gunung.",
+  "mulai": 0.2,
+  "selesai": 2.63,
+  "sementara": false,
+  "akhir_shot": 3.43
+ },
+ {
+  "shot": "S02",
+  "tokoh": "Narator",
+  "teks": "Waktu pulang, jaketnya masih basah oleh hujan hari itu.",
+  "mulai": 3.63,
+  "selesai": 8.05,
+  "sementara": false,
+  "akhir_shot": 8.65
+ },
+ {
+  "shot": "S03",
+  "tokoh": "Damar",
+  "teks": "Bu... aku cuma pergi sebentar, kan?",
+  "mulai": 8.85,
+  "selesai": 11.25,
+  "sementara": true,
+  "akhir_shot": 12.15
+ },
+ {
+  "shot": "S04",
+  "tokoh": "Narator",
+  "teks": "Gunung Sangkala, 2019.",
+  "mulai": 12.35,
+  "selesai": 15.51,
+  "sementara": false,
+  "akhir_shot": 16.31
+ },
+ {
+  "shot": "S05",
+  "tokoh": "Narator",
+  "teks": "Damar mendaki berdua dengan sahabatnya, Bayu.",
+  "mulai": 16.51,
+  "selesai": 19.92,
+  "sementara": false,
+  "akhir_shot": 20.32
+ },
+ {
+  "shot": "S06",
+  "tokoh": "Narator",
+  "teks": "Di pos terakhir, seorang perempuan menyalip mereka.",
+  "mulai": 20.52,
+  "selesai": 24.02,
+  "sementara": false,
+  "akhir_shot": 24.52
+ },
+ {
+  "shot": "S07",
+  "tokoh": "Perempuan",
+  "teks": "Adu cepat ke puncak, Mas?",
+  "mulai": 24.72,
+  "selesai": 26.16,
+  "sementara": true,
+  "akhir_shot": 26.86
+ },
+ {
+  "shot": "S08",
+  "tokoh": "Narator",
+  "teks": "Damar tertawa, lalu mengejarnya.",
+  "mulai": 27.06,
+  "selesai": 29.64,
+  "sementara": false
+ },
+ {
+  "shot": "S08",
+  "tokoh": "Bayu",
+  "teks": "Mar! Tunggu!",
+  "mulai": 30.04,
+  "selesai": 31.02,
+  "sementara": true,
+  "akhir_shot": 31.52
+ },
+ {
+  "shot": "S09",
+  "tokoh": "Narator",
+  "teks": "Hujan baru reda. Jalurnya penuh lumpur.",
+  "mulai": 31.72,
+  "selesai": 34.82,
+  "sementara": false
+ },
+ {
+  "shot": "S09",
+  "tokoh": "Narator",
+  "teks": "Tapi jejak kaki di depan Bayu... cuma satu pasang.",
+  "mulai": 35.22,
+  "selesai": 38.62,
+  "sementara": false
+ },
+ {
+  "shot": "S09",
+  "tokoh": "Narator",
+  "teks": "Jejak Damar.",
+  "mulai": 39.02,
+  "selesai": 39.98,
+  "sementara": false,
+  "akhir_shot": 41.28
+ },
+ {
+  "shot": "S10",
+  "tokoh": "Narator",
+  "teks": "Mereka tiba di tanah lapang penuh batu bersusun.",
+  "mulai": 41.48,
+  "selesai": 44.45,
+  "sementara": false
+ },
+ {
+  "shot": "S10",
+  "tokoh": "Narator",
+  "teks": "Orang desa menyebutnya Pasar Surup.",
+  "mulai": 44.85,
+  "selesai": 46.99,
+  "sementara": false,
+  "akhir_shot": 47.49
+ },
+ {
+  "shot": "S11",
+  "tokoh": "Narator",
+  "teks": "Pantangannya satu: jangan sentuh batunya.",
+  "mulai": 47.69,
+  "selesai": 50.83,
+  "sementara": false,
+  "akhir_shot": 51.23
+ },
+ {
+  "shot": "S12",
+  "tokoh": "Damar",
+  "teks": "Yu, rekam! Biar viral!",
+  "mulai": 51.43,
+  "selesai": 53.04,
+  "sementara": true,
+  "akhir_shot": 53.44
+ },
+ {
+  "shot": "S13",
+  "tokoh": "Narator",
+  "teks": "Damar menendangnya sampai roboh.",
+  "mulai": 53.64,
+  "selesai": 55.51,
+  "sementara": false,
+  "akhir_shot": 56.31
+ },
+ {
+  "shot": "S14",
+  "tokoh": "Narator",
+  "teks": "Angin berhenti.",
+  "mulai": 56.51,
+  "selesai": 57.53,
+  "sementara": false,
+  "akhir_shot": 58.93
+ },
+ {
+  "shot": "S15",
+  "tokoh": "Narator",
+  "teks": "Lalu, di lapangan kosong itu, terdengar suara orang berjualan.",
+  "mulai": 59.13,
+  "selesai": 63.36,
+  "sementara": false
+ },
+ {
+  "shot": "S15",
+  "tokoh": "Suara-suara",
+  "teks": "Monggo, Mas... tumbas...",
+  "mulai": 63.76,
+  "selesai": 66.69,
+  "sementara": true,
+  "akhir_shot": 67.39
+ },
+ {
+  "shot": "S16",
+  "tokoh": "Narator",
+  "teks": "Bayu berkedip.",
+  "mulai": 67.59,
+  "selesai": 68.41,
+  "sementara": false,
+  "akhir_shot": 69.01
+ },
+ {
+  "shot": "S17",
+  "tokoh": "Narator",
+  "teks": "Damar sudah tidak ada.",
+  "mulai": 69.21,
+  "selesai": 70.48,
+  "sementara": false,
+  "akhir_shot": 71.58
+ },
+ {
+  "shot": "S18",
+  "tokoh": "Narator",
+  "teks": "Tim SAR mencari berminggu-minggu.",
+  "mulai": 71.78,
+  "selesai": 73.77,
+  "sementara": false,
+  "akhir_shot": 74.17
+ },
+ {
+  "shot": "S19",
+  "tokoh": "Petugas",
+  "teks": "Terakhir dia di mana?",
+  "mulai": 74.37,
+  "selesai": 75.31,
+  "sementara": true
+ },
+ {
+  "shot": "S19",
+  "tokoh": "Bayu",
+  "teks": "Saya... nggak lihat, Pak.",
+  "mulai": 75.71,
+  "selesai": 77.19,
+  "sementara": true,
+  "akhir_shot": 77.89
+ },
+ {
+  "shot": "S20",
+  "tokoh": "Narator",
+  "teks": "Bayu bohong. Videonya ia sembunyikan.",
+  "mulai": 78.09,
+  "selesai": 80.92,
+  "sementara": false,
+  "akhir_shot": 81.52
+ },
+ {
+  "shot": "S21",
+  "tokoh": "Narator",
+  "teks": "Pencarian dihentikan.",
+  "mulai": 81.72,
+  "selesai": 83.02,
+  "sementara": false,
+  "akhir_shot": 83.72
+ },
+ {
+  "shot": "S22",
+  "tokoh": "Narator",
+  "teks": "Tapi setiap magrib, Ibu Damar tetap menyiapkan dua piring.",
+  "mulai": 83.92,
+  "selesai": 87.71,
+  "sementara": false,
+  "akhir_shot": 88.61
+ },
+ {
+  "shot": "S23",
+  "tokoh": "Narator",
+  "teks": "Lima tahun kemudian, Mbah Ratmi, sang juru kunci, naik sendirian.",
+  "mulai": 88.81,
+  "selesai": 93.84,
+  "sementara": false,
+  "akhir_shot": 94.24
+ },
+ {
+  "shot": "S24",
+  "tokoh": "Narator",
+  "teks": "Tepat saat senja, pasar itu buka.",
+  "mulai": 94.44,
+  "selesai": 96.95,
+  "sementara": false
+ },
+ {
+  "shot": "S24",
+  "tokoh": "Narator",
+  "teks": "Lampu minyak menyala. Pembelinya ramai.",
+  "mulai": 97.35,
+  "selesai": 99.85,
+  "sementara": false,
+  "akhir_shot": 100.35
+ },
+ {
+  "shot": "S25",
+  "tokoh": "Narator",
+  "teks": "Tidak ada satu pun yang punya wajah.",
+  "mulai": 100.55,
+  "selesai": 102.91,
+  "sementara": false,
+  "akhir_shot": 104.11
+ },
+ {
+  "shot": "S26",
+  "tokoh": "Narator",
+  "teks": "Di ujung pasar, Damar sedang menyusun batu.",
+  "mulai": 104.31,
+  "selesai": 107.3,
+  "sementara": false
+ },
+ {
+  "shot": "S26",
+  "tokoh": "Mbah Ratmi",
+  "teks": "Pulang, Le.",
+  "mulai": 107.7,
+  "selesai": 108.62,
+  "sementara": true,
+  "akhir_shot": 109.22
+ },
+ {
+  "shot": "S27",
+  "tokoh": "Damar",
+  "teks": "Belum boleh, Mbah. Yang saya robohkan itu pagar rumah orang.",
+  "mulai": 109.42,
+  "selesai": 113.22,
+  "sementara": true
+ },
+ {
+  "shot": "S27",
+  "tokoh": "Damar",
+  "teks": "Hukuman saya lima tahun.",
+  "mulai": 113.62,
+  "selesai": 115.06,
+  "sementara": true,
+  "akhir_shot": 115.56
+ },
+ {
+  "shot": "S28",
+  "tokoh": "Damar",
+  "teks": "Tapi kok... dari tadi masih senja, ya?",
+  "mulai": 115.76,
+  "selesai": 118.36,
+  "sementara": true,
+  "akhir_shot": 119.36
+ },
+ {
+  "shot": "S29",
+  "tokoh": "Narator",
+  "teks": "Pagarnya hampir utuh. Kurang satu batu.",
+  "mulai": 119.56,
+  "selesai": 122.0,
+  "sementara": false,
+  "akhir_shot": 122.6
+ },
+ {
+  "shot": "S30",
+  "tokoh": "Perempuan",
+  "teks": "Yang ini boleh pulang.",
+  "mulai": 122.8,
+  "selesai": 123.93,
+  "sementara": true
+ },
+ {
+  "shot": "S30",
+  "tokoh": "Perempuan",
+  "teks": "Yang satu lagi... belum dihukum.",
+  "mulai": 124.33,
+  "selesai": 126.41,
+  "sementara": true,
+  "akhir_shot": 127.61
+ },
+ {
+  "shot": "S31",
+  "tokoh": "Narator",
+  "teks": "Damar pulang. Ibunya memeluknya erat.",
+  "mulai": 127.81,
+  "selesai": 130.32,
+  "sementara": false,
+  "akhir_shot": 130.82
+ },
+ {
+  "shot": "S32",
+  "tokoh": "Narator",
+  "teks": "Damar hanya bertanya satu hal.",
+  "mulai": 131.02,
+  "selesai": 132.73,
+  "sementara": false
+ },
+ {
+  "shot": "S32",
+  "tokoh": "Damar",
+  "teks": "Bayu sudah mengaku, Bu?",
+  "mulai": 133.13,
+  "selesai": 134.24,
+  "sementara": true,
+  "akhir_shot": 135.24
+ },
+ {
+  "shot": "S33",
+  "tokoh": "Narator",
+  "teks": "Bayu sudah terkenal, dari cerita sahabatnya yang hilang.",
+  "mulai": 135.44,
+  "selesai": 138.8,
+  "sementara": false,
+  "akhir_shot": 139.2
+ },
+ {
+  "shot": "S34",
+  "tokoh": "Bayu",
+  "teks": "Guys, sore ini saya balik ke gunung tempat Damar hilang!",
+  "mulai": 139.4,
+  "selesai": 142.38,
+  "sementara": true,
+  "akhir_shot": 142.68
+ },
+ {
+  "shot": "S35",
+  "tokoh": "Narator",
+  "teks": "Di pos terakhir, seseorang menyalipnya.",
+  "mulai": 142.88,
+  "selesai": 145.59,
+  "sementara": false
+ },
+ {
+  "shot": "S35",
+  "tokoh": "Perempuan",
+  "teks": "Adu cepat ke puncak, Mas?",
+  "mulai": 145.99,
+  "selesai": 147.18,
+  "sementara": true,
+  "akhir_shot": 147.88
+ },
+ {
+  "shot": "S36",
+  "tokoh": "Narator",
+  "teks": "Siarannya mati tepat saat senja.",
+  "mulai": 148.08,
+  "selesai": 150.4,
+  "sementara": false,
+  "akhir_shot": 151.4
+ },
+ {
+  "shot": "S37",
+  "tokoh": "Narator",
+  "teks": "Paginya, pagar batu itu sudah utuh.",
+  "mulai": 151.6,
+  "selesai": 154.22,
+  "sementara": false,
+  "akhir_shot": 154.72
+ },
+ {
+  "shot": "S38",
+  "tokoh": "Narator",
+  "teks": "Batu terakhirnya... masih hangat.",
+  "mulai": 154.92,
+  "selesai": 157.49,
+  "sementara": false,
+  "akhir_shot": 158.89
+ },
+ {
+  "shot": "S39",
+  "tokoh": "Narator",
+  "teks": "Kalau di gunung ada orang asing mengajakmu adu cepat...",
+  "mulai": 159.09,
+  "selesai": 162.49,
+  "sementara": false
+ },
+ {
+  "shot": "S39",
+  "tokoh": "Narator",
+  "teks": "lihat dulu jejak kakinya.",
+  "mulai": 162.89,
+  "selesai": 164.41,
+  "sementara": false,
+  "akhir_shot": 165.21
+ },
+ {
+  "shot": "S40",
+  "tokoh": "Suara Bayu (berbisik)",
+  "teks": "Monggo, Mas... tumbas...",
+  "mulai": 165.41,
+  "selesai": 167.43,
+  "sementara": true,
+  "akhir_shot": 171.33
+ }
+]
