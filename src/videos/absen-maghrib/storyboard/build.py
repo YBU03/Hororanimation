@@ -34,7 +34,7 @@ Kartu akhir|Judul, slogan, logo Sandeykala, keterangan fiksi|Huruf menempel satu
 assert len(K) == len(D["shots"]) == 27
 mm = lambda x: f"{int(x//60)}:{x%60:05.2f}"
 R = [(s, *k.split("|"), [b for b in D["baris"] if b["shot"] == s["id"]]) for s, k in zip(D["shots"], K)]
-md = ["# TREATMENT: ABSEN MAGHRIB (Storyboard v1)", "", "- **Status:** menunggu ACC storyboard", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 27 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
+md = ["# TREATMENT: ABSEN MAGHRIB (final)", "", "- **Status:** ACC, sudah diproduksi", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 27 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
       "- **Gambar:** `storyboard/bagian-1.png` sampai `bagian-4.png`, diambil dari adegan dengan cahaya sebenarnya.", "- Dibuat oleh `storyboard/build.py`; ubah isi di sana.", "", "## Aturan gaya",
       "- Cahaya bercerita: **hijau pucat = Sosok**, **emas = rumah dan langgar yang aman**, **biru = luar rumah selepas maghrib**.", "- Sosok tidak berkedip, tidak punya bayangan, dan senyumnya melebar tiap kali muncul.", "- Sosok tidak pernah membaca doa atau ayat. Isi doa Dimas tidak diperdengarkan. Azan ditandai bunyi beduk saja.", "- Label judul di atas mulai S03; subtitle putih di bawah tengah.", ""]
 for i, (s, uk, gb, gr, ch, sn, bs) in enumerate(R, 1):
