@@ -32,7 +32,7 @@ Kartu akhir|Judul, Episode 1, Bersambung, logo Sandeykala|Huruf menempel satu-sa
 assert len(K) == len(D["shots"]) == 25
 mm = lambda x: f"{int(x//60)}:{x%60:05.2f}"
 R = [(s, *k.split("|"), [b for b in D["baris"] if b["shot"] == s["id"]]) for s, k in zip(D["shots"], K)]
-md = ["# TREATMENT: WARUNG TENGAH ALAS, Episode 1 (storyboard)", "", "- **Status:** naskah ACC, storyboard menunggu ACC", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 25 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
+md = ["# TREATMENT: WARUNG TENGAH ALAS, Episode 1 (final)", "", "- **Status:** ACC, sudah diproduksi", "- **Format:** 1080x1920 (9:16), 30 fps", f"- **Durasi:** {mm(D['total'])}, 25 shot. Waktu sudah final, mengikuti narasi asli (`data/timing.json`).",
       "- **Gambar:** `storyboard/bagian-1.png` sampai `bagian-4.png`, diambil dari adegan dengan cahaya sebenarnya.", "- Dibuat oleh `storyboard/build.py`; ubah isi di sana.", "", "## Aturan gaya",
       "- Cahaya bercerita: **kuning bohlam = aman**, **biru = alas**, **putih pucat = pembeli malam**, **merah = senja, batas waktu**.", "- Pembeli pojok hanya bayangan sampai S15. Wajah pocong baru jelas setelah kain dan ikatannya terlihat.", "- Mbah Karso tidak pernah punya bayangan. Tidak disebut di naskah: petunjuk untuk episode 4.", "- Label judul di atas mulai S03; subtitle putih di bawah tengah.", ""]
 for i, (s, uk, gb, gr, ch, sn, bs) in enumerate(R, 1):

@@ -49,7 +49,7 @@ export const Warung: React.FC<{ on?: number; ayun?: number; isi?: React.ReactNod
   <g transform="translate(52 318)" filter="url(#sh)"><path d="M-14 0 Q-18 -20 0 -22 Q18 -20 14 0Z" fill="#7d8488" /><path d="M13 -8 L26 -19 L28 -15 L14 -2Z M-9 -21 Q0 -34 9 -21" stroke="#7d8488" strokeWidth="2" fill="#7d8488" fillOpacity=".9" /></g><Gelas x={214} y={317} s={0.7} /><Gelas x={194} y={317} s={0.7} />
   <g filter="url(#cut)"><rect x={14} y={132} width={9} height={268} fill="#4a301e" /><rect x={247} y={132} width={9} height={268} fill="#4a301e" /><path d="M-8 158 L38 84 H232 L278 158 Q135 146 -8 158Z" fill="#6a5535" />{Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${46 + i * 8.6} 86 L${-2 + i * 13} 157`} stroke="#3f311d" strokeWidth="1.6" opacity=".7" />)}</g>
   
-  <Lampu x={135} y={226} s={0.9} on={on} tali={70} r={ayun} /><g transform="translate(135 172)" filter="url(#cut)"><path d="M-62 -13 L61 -15 L63 13 L-60 15Z" fill="#e4d7b4" /></g><Tx x={135} y={178.5} s={17} w={900} c="#7a2a20" ls={1}>KOPI 24 JAM</Tx>{depan}
+  <Lampu x={135} y={226} s={0.9} on={on} tali={70} r={ayun} /><g transform="translate(135 172)" filter="url(#cut)"><path d="M-72 -14 L71 -16 L73 14 L-70 16Z" fill="#e4d7b4" /></g><Tx x={135} y={178.5} s={17} w={900} c="#7a2a20" ls={1}>KOPI 24 JAM</Tx>{depan}
 </g>;
 export const Bangku: React.FC<{ x: number; y: number; w?: number }> = ({ x, y, w = 110 }) => <g filter="url(#sh)"><rect x={x - w / 2 + 8} y={y} width={7} height={34} fill="#3f2918" /><rect x={x + w / 2 - 15} y={y} width={7} height={34} fill="#3f2918" /><rect x={x - w / 2} y={y - 5} width={w} height={8} rx={2} fill="#7d5030" /></g>;
 /** Pojok dalam warung. */
