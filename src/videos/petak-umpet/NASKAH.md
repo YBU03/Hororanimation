@@ -1,41 +1,44 @@
-# PETAK UMPET (Naskah v1)
+# PETAK UMPET (Naskah v2)
 
 - **Status:** menunggu ACC
 - **Durasi:** sekitar 2 menit (perkiraan), 9:16
-- **Pesan utama:** Saat maghrib, panggil anakmu pulang. Pastikan yang pulang memang anakmu.
+- **Pesan utama (diucapkan langsung):** Kalau sudah maghrib, berhenti main, pulang. Jangan tinggalkan adikmu sendirian. Kalau ada yang hilang, jujur.
 - **Tokoh:** Laras (kakak), Banyu (adik), Ibu, Mbah Darmi, Peniru (berwujud Banyu)
 - **Dasar cerita:** kepercayaan lama tentang anak yang disembunyikan makhluk halus saat maghrib, dan warga yang memukul panci untuk memanggilnya. Cerita fiksi.
+- **Perubahan dari v1:** Laras kini bersalah karena meninggalkan adiknya dan berbohong; kaki Peniru terbalik; seisi rumah sudah diganti; pesan moral diucapkan terang-terangan.
 
 ## Naskah
-1. **Narator:** Pesan Ibu cuma satu. Sebelum maghrib, adikmu harus sudah di rumah.
-2. **Banyu:** Sekali lagi, Kak. Terakhir.
-3. **Laras:** Satu. Dua. Tiga.
-4. **Narator:** Di hitungan ketujuh, adzan maghrib terdengar.
-5. **Narator:** Laras membuka mata. Kebun bambu itu, sudah gelap.
-6. **Laras:** Banyu! Udahan! Ayo pulang!
-7. **Banyu:** Belum ketemu.
-8. **Narator:** Suaranya, dari atas pohon.
-9. **Narator:** Malam itu, orang sekampung memukul panci. Cara lama, memanggil anak yang disembunyikan.
-10. **Mbah Darmi:** Kalau ia muncul sendiri, jangan langsung dibawa pulang.
-11. **Narator:** Malam ketiga, Banyu ditemukan. Duduk di bawah bambu. Tersenyum.
+1. **Narator:** Adiknya hilang, karena Laras yang meninggalkannya. Tapi ia bilang, tidak tahu.
+2. **Narator:** Sore itu, mereka main petak umpet di kebun bambu.
+3. **Banyu:** Kak, jangan pulang sebelum aku ketemu, ya.
+4. **Narator:** Adzan maghrib terdengar. Laras takut. Ia lari pulang, sendirian.
+5. **Ibu:** Laras, adikmu mana?
+6. **Laras:** Nggak tahu, Bu.
+7. **Narator:** Malam itu, orang sekampung memukul panci, memanggil Banyu.
+8. **Narator:** Dari atas pohon bambu, ada yang menjawab.
+9. **Peniru:** Belum ketemu.
+10. **Mbah Darmi:** Jangan dijawab. Itu bukan dia.
+11. **Narator:** Malam ketiga, Banyu pulang sendiri. Berdiri di depan pintu. Tersenyum.
 12. **Ibu:** Ya Allah, anakku!
-13. **Narator:** Ibu memeluknya sambil menangis. Tidak ada yang mendengar Mbah Darmi.
-14. **Narator:** Sejak itu, Banyu tidak mau makan. Tidak pernah tidur.
-15. **Narator:** Setiap malam, ia berdiri di pojok kamar. Menghadap tembok. Berhitung.
+13. **Narator:** Ibu memeluknya. Hanya Laras yang melihat. Kakinya, terbalik.
+14. **Narator:** Sejak itu, ia tidak makan. Tidak tidur.
+15. **Narator:** Setiap malam, ia berdiri di pojok kamar. Berhitung.
 16. **Peniru:** Tujuh. Delapan. Sembilan.
-17. **Laras:** Banyu, kamu ngapain?
+17. **Laras:** Kamu siapa?
 18. **Peniru:** Gantian, Kak. Sekarang aku yang jaga.
-19. **Narator:** Lalu ada suara kecil, dari luar jendela.
-20. **Banyu:** Kak, kok aku nggak dicari lagi?
-21. **Narator:** Hitungan di pojok kamar, berhenti.
+19. **Narator:** Lalu jendela diketuk. Tiga kali.
+20. **Banyu:** Kak, kok aku nggak dicari?
+21. **Narator:** Di pojok kamar, hitungan berhenti.
 22. **Peniru:** Sepuluh.
-23. **Narator:** Laras lari ke kebun bambu. Ia berhitung lagi dari awal, sambil menangis.
-24. **Laras:** Banyu, Kakak datang.
-25. **Narator:** Sebuah tangan kecil menggenggam tangannya. Penuh tanah. Tapi hangat.
+23. **Narator:** Laras lari ke kebun bambu. Ia membongkar tumpukan daun, sambil menangis.
+24. **Laras:** Maafin Kakak. Kakak yang ninggalin kamu.
+25. **Narator:** Dari bawah daun, sebuah tangan kecil menggenggamnya. Masih hangat.
 26. **Narator:** Mereka pulang. Laras mengetuk pintu.
-27. **Ibu:** Siapa? Laras sudah tidur, di kamar.
-28. **Narator:** Kalau maghrib sudah memanggil, panggil anakmu pulang.
-29. **Narator:** Lalu pastikan, yang pulang memang anakmu.
-30. *(Tanpa suara: jendela kamar. Laras yang lain berdiri di balik kaca, tersenyum, telunjuk di bibir. Lampu rumah padam.)*
+27. **Ibu:** Siapa? Anak-anakku sudah tidur.
+28. **Narator:** Di balik jendela, ada dua anak. Wajahnya, wajah mereka.
+29. *(Tanpa suara: pintu terbuka sedikit. Ibu tersenyum. Kakinya juga terbalik. Gelap.)*
+30. **Narator:** Kalau sudah maghrib, berhenti main. Pulang.
+31. **Narator:** Jangan pernah meninggalkan adikmu sendirian.
+32. **Narator:** Dan kalau ada yang hilang, jujurlah. Sebelum terlambat.
 
 **Kartu akhir:** PETAK UMPET, "Kalau sudah senja, pulang.", logo Sandeykala, "Cerita ini fiksi."
